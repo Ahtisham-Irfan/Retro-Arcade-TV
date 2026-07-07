@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PIXEL PAL // Channel 8-BIT</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="room">
+
+    <div class="tv-set" id="tvSet">
+
+      <!-- brand plate -->
+      <div class="brand-plate">
+        <span class="brand-name">PIXTRON</span>
+        <span class="brand-model">MODEL CX-8</span>
+      </div>
+
+      <div class="tv-body">
+
+        <!-- speaker grille -->
+        <div class="grille">
+          <div class="grille-holes"></div>
+        </div>
+
+        <div class="screen-frame">
+          <div class="screen" id="screen">
+            <canvas id="stage" width="256" height="256"></canvas>
+
+            <div class="scanlines"></div>
+            <div class="vignette"></div>
+            <div class="glass-glare"></div>
+            <div class="tracking-glitch" id="trackingGlitch"></div>
+            <div class="noise" id="noise"></div>
+
+            <div class="channel-osd" id="channelOsd">CH 08 &nbsp;•&nbsp; <span id="modeLabel">WALK</span></div>
+            <div class="power-off-line" id="powerLine"></div>
+          </div>
+        </div>
+
+        <!-- control panel -->
+        <div class="panel">
+          <div class="knob-group">
+            <button class="knob" id="powerKnob" title="Power" aria-label="Power toggle"></button>
+            <span class="knob-label">PWR</span>
+          </div>
+          <div class="knob-group">
+            <div class="knob channel-dial" id="channelDial"></div>
+            <span class="knob-label">CH</span>
+          </div>
+          <div class="led" id="powerLed"></div>
+        </div>
+      </div>
+
+      <!-- stubby antenna -->
+      <div class="antenna left"></div>
+      <div class="antenna right"></div>
+      <div class="tv-legs"><span></span><span></span></div>
+    </div>
+
+    <!-- arcade action buttons -->
+    <div class="button-deck" id="buttonDeck">
+      <button class="action-btn" data-mode="walk">WALK</button>
+      <button class="action-btn" data-mode="jump">JUMP</button>
+      <button class="action-btn" data-mode="wave">WAVE</button>
+      <button class="action-btn" data-mode="dance">DANCE</button>
+    </div>
+
+    <p class="caption">PRESS START — SELECT AN ACTION ↑</p>
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>
